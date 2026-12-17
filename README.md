@@ -1,120 +1,125 @@
-<div align="center">
 
-# Sujith S
+<h1 align="center">Hi, I'm Sujith S 👋</h1>
 
-**AI & Data Science Undergraduate · Assistive Technology Builder**
+<h3 align="center">
+B.E. Artificial Intelligence & Data Science Student | AI & ML Enthusiast
+</h3>
 
-Salem, Tamil Nadu, India
-
-[![Email](https://img.shields.io/badge/Email-sujithsenthil1810%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sujithsenthil1810@gmail.com)
-![Phone](https://img.shields.io/badge/Phone-%2B91%2063693%2022526-25D366?style=flat)
-
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Python+Developer;Machine+Learning+Enthusiast;Generative+AI+Learner;Exploring+RAG+and+AI+Agents&center=true&width=500&height=45">
+</p>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-B.E. student in Artificial Intelligence & Data Science at Knowledge Institute of Technology, Salem. I design assistive technology for people with disabilities, turning accessibility challenges into working prototypes.
+```python
+# about_me.py
 
-- **Currently building:** Text-to-Sign Language Conversion System
-- **Focus areas:** Accessibility, applied machine learning and NLP
-- **Open to:** Entry-level opportunities in technology
+class Sujith:
+    def __init__(self):
+        self.name = "Sujith S"
+        self.location = "Salem, Tamil Nadu, India"
+        self.degree = "B.E. Artificial Intelligence and Data Science"
+        self.college = "Knowledge Institute of Technology (KIOT)"
+        self.graduation = 2027
 
-## Profile Overview
+        self.skills = [
+            "Python", "Java", "SQL",
+            "Machine Learning", "Pandas", "NumPy"
+        ]
 
-```mermaid
-flowchart TD
-    S[Sujith S] --> A[Programming]
-    S --> B[AI and NLP]
-    S --> C[Hardware]
-    S --> D[Platforms]
-    A --> A1[Python, Java, C, C++]
-    B --> B1[ML, Speech and Text]
-    C --> C1[Arduino, Raspberry Pi]
-    D --> D1[ServiceNow, GitHub]
+        self.exploring = [
+            "Generative AI", "RAG",
+            "LangChain", "LangGraph",
+            "Ollama", "MCP"
+        ]
+
+        self.interests = [
+            "AI Applications",
+            "Machine Learning",
+            "AI Agents",
+            "Problem Solving"
+        ]
+
+    def motto(self):
+        return "Learn, Build, Improve and Grow! 🚀"
+
+me = Sujith()
+print(me.motto())
 ```
 
-## Tech Stack
+- 🎓 Currently pursuing B.E. in AI & Data Science.
+- 🤖 Interested in Artificial Intelligence and Generative AI.
+- 🐍 Building projects using Python and Machine Learning.
+- 🔍 Exploring RAG applications and AI Agents.
+- 🚀 Always interested in learning new technologies.
 
-| Area | Technologies |
+---
+
+## 🛠️ Tech Stack
+
+| Category | Technologies |
 |---|---|
-| Programming | Python, Java (Intermediate), C, C++ |
-| AI | Machine Learning, NLP, Speech-to-Text, Text-to-Speech |
-| Hardware | Arduino, Raspberry Pi, L298N Motor Driver, DC Motors |
-| Tools & Platforms | ServiceNow, Now Learning, Git, GitHub, MS Office |
+| Programming Languages | Python, Java, SQL |
+| Data Science | Pandas, NumPy |
+| Machine Learning | Scikit-learn |
+| Generative AI | LLMs, RAG, AI Agents |
+| Frameworks & Tools | LangChain, LangGraph, Ollama |
+| Vector Database | ChromaDB |
+| Development Tools | VS Code, Google Colab, Git, GitHub |
 
-## Featured Projects
+---
 
-| Project | Description | Stack |
+## 🚀 Projects
+
+| Project | Technologies | Description |
 |---|---|---|
-| **Remote-Controlled Wheelchair** | Wireless mobility control for physically disabled and elderly users, with obstacle detection proposed as a safety addition | Arduino / Raspberry Pi, Bluetooth / Wi-Fi, L298N |
-| **Conversational AI for Persons with Disabilities** | Voice-driven assistant giving visually impaired users screen-free access to information and services | NLP, Speech-to-Text, Text-to-Speech |
-| **Text-to-Sign Language Conversion** *(in progress)* | App that maps typed or spoken text to sign-language visuals for hearing-impaired users | NLP, Gesture Mapping |
+| Credit Card Fraud Detection | Python, Machine Learning, Pandas | Machine learning project to identify potentially fraudulent transactions. |
+| Restaurant Menu Search RAG | Python, RAG, LLMs | Retrieves relevant restaurant menu information using a RAG-based approach. |
+| Ollama Embeddings RAG | Python, Ollama, ChromaDB | Explores document embeddings and semantic search using RAG. |
+| RAG Search | Python, Generative AI | Explores different approaches to Retrieval-Augmented Generation. |
+| MCP Calculator | Python, MCP | Built an MCP client-server application with addition, subtraction and multiplication tools. |
 
-## How the Projects Work
+---
 
-### Remote-Controlled Wheelchair
+## 🎓 Education
 
-```mermaid
-flowchart TD
-    U[User command] --> W[Bluetooth / Wi-Fi]
-    W --> M[Arduino / Raspberry Pi]
-    M --> D[L298N motor driver]
-    D --> R[DC motors move wheelchair]
-    O[Ultrasonic / IR sensors - proposed] -.-> M
-```
+| Qualification | Institution | Year |
+|---|---|---|
+| B.E. Artificial Intelligence & Data Science | Knowledge Institute of Technology, Salem | 2023–2027 |
 
-### Conversational AI Assistant
+---
 
-```mermaid
-flowchart TD
-    A[User speaks] --> B[Speech-to-Text]
-    B --> C[NLP understands request]
-    C --> D[Information or service]
-    D --> E[Text-to-Speech reply]
-```
+## 📚 Currently Learning
 
-### Text-to-Sign Language (in progress)
+- Retrieval-Augmented Generation (RAG)
+- Large Language Models (LLMs)
+- LangChain and LangGraph
+- Model Context Protocol (MCP)
+- AI Agent Development
+- Machine Learning Applications
 
-```mermaid
-flowchart TD
-    A[Typed or spoken input] --> B[Text]
-    B --> C[NLP gesture mapping]
-    C --> D[Gesture animation library]
-    D --> E[Sign-language visuals]
-```
+---
 
-## Internships & Training
+## 📊 GitHub Statistics
 
-- **IMAGECON:** Machine Learning Workshop & Internship, with hands-on model building
-- **YBI Foundation:** Data Science & ML Programme, covering preprocessing and model evaluation
-- **Forage:** Cybersecurity Analyst Job Simulation, covering threat detection and incident response
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sujithsenthilkumar&show_icons=true&theme=tokyonight" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujithsenthilkumar&layout=compact&theme=tokyonight" height="160"/>
+</p>
 
-## Certifications
+---
 
-- ServiceNow, Business Automation
-- YBI Foundation, Data Science & ML
-- Forage, Cybersecurity Analyst Job Simulation
-- IMAGECON, Machine Learning
+## 📬 Connect With Me
 
-## Learning Journey
+<p align="center">
+  <a href="https://github.com/sujithsenthilkumar">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github">
+  </a>
+</p>
 
-```mermaid
-flowchart TD
-    A[2021: SSLC, All Pass] --> B[2021-2023: HSC, 73%]
-    B --> C[2023-2027: B.E. AI and Data Science]
-    C --> D[Goal: entry-level tech role]
-```
-
-## Education
-
-| Qualification | Institution | Year | Score |
-|---|---|---|---|
-| B.E., AI & Data Science | Knowledge Institute of Technology, Salem | 2023 – 2027 | 72% (up to Sem 5) |
-| HSC | AKV Matric Hr. Sec. School, Mallasamudram, Namakkal | 2021 – 2023 | 73% |
-| SSLC | AKV Matric Hr. Sec. School, Mallasamudram, Namakkal | 2021 | All Pass |
-
-## Soft Skills
-
-Problem Solving · Teamwork · Adaptability · Communication
+<p align="center">
+  <b>Thanks for visiting my profile! 😊</b><br>
+  Let's learn, build and grow together.
+</p>
