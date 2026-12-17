@@ -1,10 +1,10 @@
+# 👋 Hello, I'm Sujith S
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=Sujith%20S&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
-</p>
+\<h2 align="center">AI & Data Science Student | Generative AI Enthusiast\</h2>
 
-<h3 align="center">AI & Data Science Student | Generative AI & ML</h3>
-<p align="center">Building intelligent applications with Python, RAG and AI Agents 🚀</p>
+\<p align="center">   Building intelligent applications with Python, Machine Learning, RAG and AI Agents. \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=venom&color=0:141E30,100:243B55&height=180&section=header&text=SUJITH%20S&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=45](https://capsule-render.vercel.app/api?type=venom\&color=0:141E30,100:243B55\&height=180\&section=header\&text=SUJITH%20S\&fontSize=48\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=45)" width="100%"/> \</p>
 
 ## 👨‍💻 About Me
 
@@ -12,15 +12,17 @@
 class Sujith:
     def __init__(self):
         self.name = "Sujith S"
-        self.location = "Salem, Tamil Nadu, India"
-        self.degree = "B.E. AI & Data Science"
-        self.college = "KIOT"
+        self.degree = "B.E. Artificial Intelligence & Data Science"
+        self.college = "Knowledge Institute of Technology"
         self.graduation = 2027
-        self.skills = ["Python", "Java", "SQL"]
-        self.interests = ["GenAI", "RAG", "AI Agents"]
+        self.interests = ["Generative AI", "Machine Learning", "RAG"]
+        self.learning = ["LangChain", "LangGraph", "MCP", "AI Agents"]
 
-    def goal(self):
-        return "Become an AI Developer"
+    def introduce(self):
+        print("Learning, building and growing in AI!")
+```
+
+## 🛠️ Tech Stack
 ```
 
 ```
