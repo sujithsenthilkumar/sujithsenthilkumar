@@ -1,52 +1,28 @@
 
-<h1 align="center">Hi, I'm Sujith S 👋</h1>
-
-<h3 align="center">
-B.E. Artificial Intelligence & Data Science Student | AI & ML Enthusiast
-</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Python+Developer;Machine+Learning+Enthusiast;Generative+AI+Learner;Exploring+RAG+and+AI+Agents&center=true&width=500&height=45">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=Sujith%20S&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 </p>
 
----
+<h3 align="center">AI & Data Science Student | Generative AI & ML</h3>
+<p align="center">Building intelligent applications with Python, RAG and AI Agents 🚀</p>
 
 ## 👨‍💻 About Me
 
 ```python
-# about_me.py
-
 class Sujith:
     def __init__(self):
         self.name = "Sujith S"
         self.location = "Salem, Tamil Nadu, India"
-        self.degree = "B.E. Artificial Intelligence and Data Science"
-        self.college = "Knowledge Institute of Technology (KIOT)"
+        self.degree = "B.E. AI & Data Science"
+        self.college = "KIOT"
         self.graduation = 2027
+        self.skills = ["Python", "Java", "SQL"]
+        self.interests = ["GenAI", "RAG", "AI Agents"]
 
-        self.skills = [
-            "Python", "Java", "SQL",
-            "Machine Learning", "Pandas", "NumPy"
-        ]
+    def goal(self):
+        return "Become an AI Developer"
+```
 
-        self.exploring = [
-            "Generative AI", "RAG",
-            "LangChain", "LangGraph",
-            "Ollama", "MCP"
-        ]
-
-        self.interests = [
-            "AI Applications",
-            "Machine Learning",
-            "AI Agents",
-            "Problem Solving"
-        ]
-
-    def motto(self):
-        return "Learn, Build, Improve and Grow! 🚀"
-
-me = Sujith()
-print(me.motto())
 ```
 
 - 🎓 Currently pursuing B.E. in AI & Data Science.
