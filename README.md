@@ -13,9 +13,6 @@
 
 ## 👨‍💻 About Me
 
-
-## 👨‍💻 About Me
-
 ```python
 class Sujith:
     def __init__(self):
