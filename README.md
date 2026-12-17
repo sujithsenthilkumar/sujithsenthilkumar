@@ -1,14 +1,18 @@
 # 👋 Hello, I'm Sujith S
 
-\<h2 align="center">AI & Data Science Student | Generative AI Enthusiast\</h2>
 
-\<p align="center">   Building intelligent applications with Python, Machine Learning, RAG and AI Agents. \</p>
-
-\<p align="center">   \<img src="
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:141E30,100:243B55&height=180&section=header&text=SUJITH%20S&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=45" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=SUJITH%20S&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 </p>
-width="100%"/> \</p>
+
+<h2 align="center">AI & Data Science Student | Generative AI Enthusiast</h2>
+
+<p align="center">
+  Building intelligent applications with Python, Machine Learning, RAG and AI Agents.
+</p>
+
+## 👨‍💻 About Me
+
 
 ## 👨‍💻 About Me
 
