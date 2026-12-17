@@ -59,15 +59,37 @@ print(me.motto())
 
 ## 🛠️ Tech Stack
 
-| Category | Technologies |
-|---|---|
-| Programming Languages | Python, Java, SQL |
-| Data Science | Pandas, NumPy |
-| Machine Learning | Scikit-learn |
-| Generative AI | LLMs, RAG, AI Agents |
-| Frameworks & Tools | LangChain, LangGraph, Ollama |
-| Vector Database | ChromaDB |
-| Development Tools | VS Code, Google Colab, Git, GitHub |
+
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,mysql" />
+</p>
+
+### 📊 Data Science & Machine Learning
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+</p>
+
+### 🤖 Generative AI & RAG
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MCP-6E40C9?style=for-the-badge" />
+</p>
+
+### 🌐 Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,streamlit" />
+</p>
+
+### 🧰 Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,googlecolab" />
+</p>
 
 ---
 
