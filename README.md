@@ -4,7 +4,11 @@
 
 \<p align="center">   Building intelligent applications with Python, Machine Learning, RAG and AI Agents. \</p>
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=venom&color=0:141E30,100:243B55&height=180&section=header&text=SUJITH%20S&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=45](https://capsule-render.vercel.app/api?type=venom\&color=0:141E30,100:243B55\&height=180\&section=header\&text=SUJITH%20S\&fontSize=48\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=45)" width="100%"/> \</p>
+\<p align="center">   \<img src="
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:141E30,100:243B55&height=180&section=header&text=SUJITH%20S&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=45" width="100%"/>
+</p>
+width="100%"/> \</p>
 
 ## 👨‍💻 About Me
 
