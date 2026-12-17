@@ -1,4 +1,4 @@
-class Rajamurugan:
+class Sujith:
     name              = "Sujith S"
     location          = "Salem, Tamil Nadu — 637502, India"
     degree            = "B.Tech Artificial Intelligence & Data Science"
